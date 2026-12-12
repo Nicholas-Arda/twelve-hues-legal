@@ -1,8 +1,9 @@
 ---
-title: Twelve Hues
+title: Althea
 ---
 
-# Twelve Hues
+# Althea
 
 - [Privacy Policy](./privacy-policy)
 - [Delete your account](./delete-account)
+- [Terms of Use](./terms-of-use)
