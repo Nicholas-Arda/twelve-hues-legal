@@ -19,7 +19,7 @@ Our [Privacy Policy](./privacy-policy) explains what we do with your data. It is
 
 ## 1. Who can use the app
 
-You must be at least 13 years old. If you are under the age of majority where you live, a parent or guardian must agree to these terms for you. One account is for one person.
+You must be at least 16 years old (18 years old in Brazil, India and China). If you are under the age of majority where you live, a parent or guardian must agree to these terms for you. One account is for one person.
 
 ## 2. Your account
 
@@ -65,7 +65,7 @@ When you delete your account, we delete your results, wardrobe and account data 
 
 Your photos stay yours. You let us use them only to provide the app to you: to measure your coloring, check photo quality and, when you tap See it realistic, create your image, as the Privacy Policy describes. We do not use your photos for advertising or to train AI models.
 
-Only use photos **of yourself**, or of someone who has agreed to it. Do not upload photos of other people without their permission, photos of children under 13, or content that is illegal, sexual, violent or hateful.
+Only use photos **of yourself**, or of someone who has agreed to it. Do not upload photos of other people without their permission, photos of anyone under 16 (18 in Brazil, India and China), or content that is illegal, sexual, violent or hateful.
 
 ## 8. Fair use
 
