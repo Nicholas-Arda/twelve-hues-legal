@@ -6,6 +6,8 @@ title: Terms of Use
 
 # Terms of Use
 
+Effective date: December 15, 2026
+
 These terms are an agreement between you and Arda Şen ("we", "us"), the publisher of the Althea app ("the app"). By creating an account or using the app you accept them. If you do not agree, please do not use the app. Questions: **support@ardasenn.com**.
 
 Our [Privacy Policy](./privacy-policy) explains what we do with your data. It is part of these terms.
